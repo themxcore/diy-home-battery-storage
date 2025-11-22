@@ -1,0 +1,31 @@
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Sensitive data
+config/*_private.h
+config/secrets.yaml
+*.key
+*.pem
+
+# Measurements & Logs (optional - entfernen falls du diese committen willst)
+# measurements/*.csv
+# measurements/*.log
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Build files (falls Battery-Emulator als Submodule genutzt wird)
+Battery-Emulator/.pio/
+Battery-Emulator/build/
+
+# Photos (optional - große Dateien)
+# photos/*.jpg
+# photos/*.png
